@@ -1,0 +1,15 @@
+# DeployMaster - Desktop Deployment Automation Tool
+# Python 3.11+ required
+
+# UI Framework
+customtkinter>=5.2.0
+
+# SSH and SFTP
+paramiko>=3.4.0
+
+# Cryptographic dependencies (for Paramiko)
+bcrypt>=4.0.0
+cryptography>=42.0.0
+
+# Image processing (optional - for UI icons)
+Pillow>=10.0.0
